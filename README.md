@@ -17,15 +17,3 @@ Small, progressively-built crawlers that walk a site and turn it into a sitemap:
 pip install requests beautifulsoup4
 python obsweb.py
 ```
-
-## 📁 [react-basics](react-basics)
-
-A React + Vite sandbox from a front-end workshop: small components covering state, lists, counters, a board and routing.
-
-```bash
-cd my-app
-npm install
-npm run dev
-```
-
-> Teaching material — intentionally small and incremental.
